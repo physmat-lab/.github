@@ -1,44 +1,44 @@
-# MoFan · PhysMat Lab × WishEngine (许愿机)
+# PhysMat Lab — Verifiable Optics, Physical AI Data, Deterministic MCP & x402 Signal Mesh
 
-**Photo to True 4K PBR+SSS in 10 Seconds · 0 KB LUT Silicon Optics · Deterministic AI Dev Guardrails**
+**0 KB LUT 4D Analytic SSS · 4-Modality Physical AI Data · 13-Tool Remote MCP · Base Mainnet x402 Verifiable Microstructure Feeds**
 
-PhysMat Lab builds physics-grounded optical rendering kernels, cross-engine 4K PBR+SSS production tooling, and zero-dependency deterministic guardrails for AI coding agents.
+- **Official Portal**: https://physmatlab.com
+- **Production Edge API**: `https://api.physmatlab.com` (`/health` · `/.well-known/x402.json` · `/.well-known/mcp.json` · `/llms.txt`)
 
-### Live Interactive Entrypoints (Zero Login · Zero External CDN)
-- **True 4K PBR+SSS Browser Studio (UE5 ORM + Unity MaskMap + Blender 4.x)**: https://physmatlab.com/portal.html?utm_source=github_org
-- **Public Silicon Benchmarks & Founding 10 Free 4K Partner Program**: https://physmatlab.com/benchmark.html?utm_source=github_org
-- **WishEngine Live 3D Optical Canvas & 12-Tool Symmetric MCP Bus**: https://physmatlab.com/wish.html?utm_source=github_org
-- **Interactive OpenAPI 3.1 Playground & Remote MCP**: https://physmatlab.com/docs.html?utm_source=github_org
-- **Official Lab Website & Commercial Plans**: https://physmatlab.com/?utm_source=github_org
+---
 
-![WishEngine Live Verified Node](https://api.physmatlab.com/v1/exchange/badge/open_seed_optics_jade_v1.svg)
+## 1. QED Verifiable Market Microstructure & 5-Radar x402 Signal Mesh (Base Mainnet USDC)
 
-### Verified Empirical Highlights
+Live 7x24 cryptographically pre-committed feeds settled via official **x402 v1** (`https://facilitator.payai.network`, gasless EIP-3009 or direct Base USDC `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`):
 
-| Track | Baseline | PhysMat Measured Result | Verification |
-| :--- | :--- | :--- | :--- |
-| **PBRT-v4 Stanford Dragon (SSS)** | Official C++20 VolPath | **9.39× Equal-RMSE · 0 KB LUT** | NVIDIA FLIP + 4K60 capture |
-| **Blender Cycles 256-spp CUDA** | Principled Random-Walk (12.52s) | **8.80s (1.42×–1.46×) · 0 KB LUT** | Single RTX 4090 Laptop 16GB |
-| **True 4K Cross-Engine Export** | 1024px upscalers / manual wiring | **4096×4096 7 Maps + `import_blender_4x.py`** | Zero-EXIF + Auto-Unlock Checkout |
-| **AI Coding Agent Guardrails** | Unguarded tests & noisy tracebacks | **-85% to -95% tokens · 0 fake tests** | Zero-dep Python AST + Remote MCP |
+- **Live Dashboard & Free Verifier**: https://api.physmatlab.com/qed/ · `GET /qed/v1/qed/verify` · `GET /qed/v1/rfq/open`
+- **5 Free Delayed Samples (HTTP 200, Zero Auth)**:
+  - `/qed/v1/sample/tomo` · `/qed/v1/sample/magnet` · `/qed/v1/sample/funding` · `/qed/v1/sample/sports` · `/qed/v1/sample/security`
+- **5 Paid Live Feeds (HTTP 402 · $0.05-$0.25 Base USDC/call)**:
+  - `/qed/v1/tomo/regime` ($0.05) · `/qed/v1/flow/magnet` ($0.10) · `/qed/v1/funding/safe` ($0.05) · `/qed/v1/sports/maker` ($0.05) · `/qed/v1/security/deep` ($0.25)
+- **Open-Source Bot Adapter & Verifier (MIT)**: https://github.com/physmat-lab/qed-verify
 
-### Public Open-Source Repositories
+---
 
-| Repository | Focus | License |
+## 2. Zero-Login Remote MCP Gateway & AI Coding Guardrails
+
+Connect Cursor, Claude Code, Windsurf, or GitHub Actions to `https://api.physmatlab.com/mcp` in 15 seconds (free single-call tier; `$39/mo` Pro or `$0.05/call` x402 Base USDC):
+
+| Repository | Purpose | Quickstart |
 | :--- | :--- | :--- |
-| [PhysMat-SSS](https://github.com/physmat-lab/PhysMat-SSS) | 20.46M 5-channel PBR + subsurface thickness estimator for Blender 4.x & ComfyUI | Dual License |
-| [wishengine-core](https://github.com/physmat-lab/wishengine-core) | **WishEngine (许愿机)** open verifiable primitive contract language, static checker & 8-domain free seed runner | MIT |
-| [blackbox-node-bridge](https://github.com/physmat-lab/blackbox-node-bridge) | Zero-dependency local Ed25519 black-box gateway CLI (join WishEngine & earn marginal royalties without uploading source code) | MIT |
-| [code-ratchet](https://github.com/physmat-lab/code-ratchet) | Zero-dependency Python AST high-water-mark gate blocking fake tests & circular imports | MIT |
-| [ai-err-slim](https://github.com/physmat-lab/ai-err-slim) | Zero-dependency C++/CUDA/Rust/Python error-log compressor for AI coding agents | MIT |
-| [gpu-roofline-probe](https://github.com/physmat-lab/gpu-roofline-probe) | Empirical sustained VRAM bandwidth & FP16/BF16/FP32 compute roofline profiler | MIT |
-| [llm-sink-xray](https://github.com/physmat-lab/llm-sink-xray) | Open Transformer attention-sink & L3/L31 massive-activation diagnostic probe | MIT |
-| [aesthetic-compress-probe](https://github.com/physmat-lab/aesthetic-compress-probe) | Perceptual lossless (<1/255) & visual composition Pareto benchmark CLI | MIT |
+| [wishengine-core](https://github.com/physmat-lab/wishengine-core) | 13-Tool Streamable HTTP MCP Gateway + x402 Base USDC | [Live Sandbox](https://physmatlab.com/mcp.html#mcp-live-try) |
+| [code-ratchet](https://github.com/physmat-lab/code-ratchet) | Zero-dep AST guardrail blocking AI fake tests | `pip install code-ratchet` |
+| [gpu-roofline-probe](https://github.com/physmat-lab/gpu-roofline-probe) | Empirical NVIDIA GPU VRAM bandwidth & cloud waste auditor | `pip install gpu-roofline-probe` |
+| [ai-err-slim](https://github.com/physmat-lab/ai-err-slim) | Deterministic ~90% Python & Node traceback token compressor | MIT CLI & MCP |
+| [mirror-guardrail-action](https://github.com/physmat-lab/mirror-guardrail-action) | WASM32 GitHub Action PR gate (Python + Solidity + Physics) | `uses: physmat-lab/mirror-guardrail-action@v1.0.0` |
 
-### Commercial Support & Creator Verification
-- **Founding 10 Design Partners (Free)**: Apply at https://physmatlab.com/benchmark.html#partners for 3 custom true-4K PBR+SSS production packs in exchange for an anonymized before/after showcase.
-- **爱发电官方主页（国内创作者认证声明 / Afdian Creator Page）**:
-  - https://ifdian.net/a/physmatlab
-  - https://ifdian.net/u/0911b2b0fbc511f1bbba52540083324c
-  - 本 GitHub 组织（`physmat-lab` / 创作者 MoFan · 谟凡）已正式入驻爱发电，上方链接为本人唯一官方爱发电创作者主页，用于国内开源赞助、真 4K 材质生产包与独立工作室商用授权。
-- **Contact**: hello@physmatlab.com · fanmo2004@outlook.com
+---
+
+## 3. 0 KB LUT 4D Analytic SSS & 4-Modality Physical AI Data
+
+- [PhysMat-SSS](https://github.com/physmat-lab/PhysMat-SSS) — Closed-form 4D Analytic Subsurface Scattering (55.9 FPS @ 4K in UE5.9, 0.00 ms SSSS pass, 0 KB LUT, 9.39x PBRT-v4). [3D Studio](https://physmatlab.com/studio.html) · [Pricing ($19-$199)](https://physmatlab.com/pricing.html)
+- [physmat-4modality-50k-dataset](https://github.com/physmat-lab/physmat-4modality-50k-dataset) — Conservation-verified 4-modality physical sensor dataset (Visible RGB + 8-14 um Planck LWIR + Beer-Lambert Chemical + Fresnel Stokes Polarization; 0 violations across 6.29M px). [Enterprise Custom Pipelines](https://physmatlab.com/enterprise.html)
+
+---
+
+**Licensing & Enterprise NDA**: `licensing@physmatlab.com` · **Support**: `hello@physmatlab.com` · **Public License Audit**: https://physmatlab.com/verify.html
