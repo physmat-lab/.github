@@ -1,44 +1,24 @@
-# PhysMat Lab — Verifiable Optics, Physical AI Data, Deterministic MCP & x402 Signal Mesh
+# PhysMat Lab — Verifiable Optical Physics, Physical AI Data & Deterministic Engineering Infrastructure
 
-**0 KB LUT 4D Analytic SSS · 4-Modality Physical AI Data · 13-Tool Remote MCP · Base Mainnet x402 Verifiable Microstructure Feeds**
+> Three cleanly separated commercial tracks powered by one global Cloudflare Edge + D1 + R2 fulfillment engine (0% Royalty EULA · 14-Day All-Rail Refund · Zero-Upload Privacy).
 
-- **Official Portal**: https://physmatlab.com
-- **Production Edge API**: `https://api.physmatlab.com` (`/health` · `/.well-known/x402.json` · `/.well-known/mcp.json` · `/llms.txt`)
+## 1. Real-Time 3D Optics & Physical AI Data ([physmatlab.com](https://physmatlab.com/))
+- **PhysMat 4D Analytic SSS Studio Pack ($199 Perpetual ≤5 Seats · Instant 139 MB 5-Engine ZIP)**: 0 KB LUT, `0.00 ms` UE5.9 SSSS Pass, `55.9 FPS @ 4K`, `9.39x` equal-RMSE vs PBRT-v4 (`UE5.9 .uassets` + Unity URP/HDRP + Blender OSL + Vulkan + WebGL2). [Buy / Inspect](https://physmatlab.com/pricing.html) · [Commercial EULA](https://physmatlab.com/eula.html)
+- **4-Modality Conservation-Verified Physical Sensor Data ($2,500+ Custom · 0% Broker Cut)**: Pixel-registered Visible RGB + 8–14 um Planck LWIR + Beer-Lambert Chemical + Fresnel Stokes Polarization (`6.29M px`, `0` violations). [Download Free 50K Parquet](https://github.com/physmat-lab/physmat-4modality-50k-dataset/releases/tag/v1.0.0) · [Book 30-Min Engineering Call (.ics)](https://physmatlab.com/enterprise.html#sec-scheduler) · [10s Pro-Forma Invoice PDF](https://physmatlab.com/enterprise.html#sec-proforma)
+- **1-Page Verifiable Technical Whitepaper (PDF)**: https://physmatlab.com/whitepaper.html
 
----
-
-## 1. QED Verifiable Market Microstructure & 5-Radar x402 Signal Mesh (Base Mainnet USDC)
-
-Live 7x24 cryptographically pre-committed feeds settled via official **x402 v1** (`https://facilitator.payai.network`, gasless EIP-3009 or direct Base USDC `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`):
-
-- **Live Dashboard & Free Verifier**: https://api.physmatlab.com/qed/ · `GET /qed/v1/qed/verify` · `GET /qed/v1/rfq/open`
-- **5 Free Delayed Samples (HTTP 200, Zero Auth)**:
-  - `/qed/v1/sample/tomo` · `/qed/v1/sample/magnet` · `/qed/v1/sample/funding` · `/qed/v1/sample/sports` · `/qed/v1/sample/security`
-- **5 Paid Live Feeds (HTTP 402 · $0.05-$0.25 Base USDC/call)**:
-  - `/qed/v1/tomo/regime` ($0.05) · `/qed/v1/flow/magnet` ($0.10) · `/qed/v1/funding/safe` ($0.05) · `/qed/v1/sports/maker` ($0.05) · `/qed/v1/security/deep` ($0.25)
-- **Open-Source Bot Adapter & Verifier (MIT)**: https://github.com/physmat-lab/qed-verify
-
----
-
-## 2. Zero-Login Remote MCP Gateway & AI Coding Guardrails
-
-Connect Cursor, Claude Code, Windsurf, or GitHub Actions to `https://api.physmatlab.com/mcp` in 15 seconds (free single-call tier; `$39/mo` Pro or `$0.05/call` x402 Base USDC):
+## 2. RatchetGuard — AI Coding Guardrails & GPU FinOps MCP ([physmatlab.com/mcp.html](https://physmatlab.com/mcp.html))
+Zero-login Streamable HTTP MCP (`https://api.physmatlab.com/mcp`) for **Cursor, VS Code, Claude Code & Claude Desktop** (`$0` Free Single-Call · `$9` One-Time 200-Call Starter · `$39/mo` Pro):
 
 | Repository | Purpose | Quickstart |
 | :--- | :--- | :--- |
-| [wishengine-core](https://github.com/physmat-lab/wishengine-core) | 13-Tool Streamable HTTP MCP Gateway + x402 Base USDC | [Live Sandbox](https://physmatlab.com/mcp.html#mcp-live-try) |
-| [code-ratchet](https://github.com/physmat-lab/code-ratchet) | Zero-dep AST guardrail blocking AI fake tests | `pip install code-ratchet` |
-| [gpu-roofline-probe](https://github.com/physmat-lab/gpu-roofline-probe) | Empirical NVIDIA GPU VRAM bandwidth & cloud waste auditor | `pip install gpu-roofline-probe` |
-| [ai-err-slim](https://github.com/physmat-lab/ai-err-slim) | Deterministic ~90% Python & Node traceback token compressor | MIT CLI & MCP |
-| [mirror-guardrail-action](https://github.com/physmat-lab/mirror-guardrail-action) | WASM32 GitHub Action PR gate (Python + Solidity + Physics) | `uses: physmat-lab/mirror-guardrail-action@v1.0.0` |
+| [code-ratchet](https://github.com/physmat-lab/code-ratchet) | AST anti-regression ratchet blocking AI fake tests (`v0.1.3`, MIT) | `pip install code-ratchet` |
+| [gpu-roofline-probe](https://github.com/physmat-lab/gpu-roofline-probe) | Empirical NVIDIA VRAM bandwidth & cloud FinOps probe (`v0.1.3`, MIT) | `pip install gpu-roofline-probe` |
+| [ai-err-slim](https://github.com/physmat-lab/ai-err-slim) | Deterministic ~90% traceback token compressor (MIT) | `pip install ai-err-slim` |
+| [mirror-guardrail-action](https://github.com/physmat-lab/mirror-guardrail-action) | Zero-dependency GitHub Action PR guardrail (`v1.0.0`, MIT) | [Marketplace Action](https://github.com/physmat-lab/mirror-guardrail-action) |
+| [wishengine-core](https://github.com/physmat-lab/wishengine-core) | Hosted 13-Tool MCP Gateway (Official MCP Registry + Glama 100% Uptime) | [Live Sandbox](https://physmatlab.com/mcp.html) |
 
----
-
-## 3. 0 KB LUT 4D Analytic SSS & 4-Modality Physical AI Data
-
-- [PhysMat-SSS](https://github.com/physmat-lab/PhysMat-SSS) — Closed-form 4D Analytic Subsurface Scattering (55.9 FPS @ 4K in UE5.9, 0.00 ms SSSS pass, 0 KB LUT, 9.39x PBRT-v4). [3D Studio](https://physmatlab.com/studio.html) · [Pricing ($19-$199)](https://physmatlab.com/pricing.html)
-- [physmat-4modality-50k-dataset](https://github.com/physmat-lab/physmat-4modality-50k-dataset) — Conservation-verified 4-modality physical sensor dataset (Visible RGB + 8-14 um Planck LWIR + Beer-Lambert Chemical + Fresnel Stokes Polarization; 0 violations across 6.29M px). [Enterprise Custom Pipelines](https://physmatlab.com/enterprise.html)
-
----
-
-**Licensing & Enterprise NDA**: `licensing@physmatlab.com` · **Support**: `hello@physmatlab.com` · **Public License Audit**: https://physmatlab.com/verify.html
+## 3. Autonomous Agent x402 Edge Economy ([physmatlab.com/agent.html](https://physmatlab.com/agent.html))
+- **11 Official Base Mainnet USDC x402 v1 Routes (`$0.05–$0.25/call`)** + 5 Free Delayed QED Samples + 4 Zero-Browser 128 MB WASM32 Apify Actors
+- **Interactive Scalar OpenAPI 3.1 Docs**: https://physmatlab.com/docs.html · **Live Global SLO Status**: https://physmatlab.com/status.html
+- **x402 Bazaar Manifest**: `https://api.physmatlab.com/.well-known/x402.json` · **A2A Agent Card**: `https://api.physmatlab.com/.well-known/agent-card.json` · **Automated Install Guide**: `https://physmatlab.com/llms-install.md`
